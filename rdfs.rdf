@@ -1,0 +1,1223 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject/"
+     xml:base="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:swrl="http://www.w3.org/2003/11/swrl#"
+     xmlns:swrla="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#"
+     xmlns:swrlb="http://www.w3.org/2003/11/swrlb#"
+     xmlns:ontologie_prject="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled -->
+
+    <owl:AnnotationProperty rdf:about="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+    
+
+
+    <!-- http://www.w3.org/2000/01/rdf-schema#seeAlso -->
+
+    <rdf:Description rdf:about="http://www.w3.org/2000/01/rdf-schema#seeAlso">
+        <rdfs:seeAlso>http://dbpedia.org/resource/Algiers</rdfs:seeAlso>
+    </rdf:Description>
+    
+
+
+    <!-- http://www.w3.org/2002/07/owl#sameAs -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2002/07/owl#sameAs">
+        <owl:sameAs>https://www.wikidata.org/wiki/Q2620</owl:sameAs>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#accessible_par -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#accessible_par">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#donne_acces_a"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Transport"/>
+        <rdfs:comment xml:lang="fr">Destination accessible par Transport</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#contient -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#contient">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#situe_a"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Hebergement"/>
+        <rdfs:comment xml:lang="fr">Destination contient Hébergement</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#donne_acces_a -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#donne_acces_a">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Transport"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Destination"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#fourni_par -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#fourni_par">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#offre_service"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Service"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Hebergement"/>
+        <rdfs:comment xml:lang="fr">Service fourni par Hébegement</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#heberge -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#heberge">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#loge_dans"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Hebergement"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Touriste"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#loge_dans -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#loge_dans">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Touriste"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Hebergement"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#offre_service -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#offre_service">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Hebergement"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Service"/>
+        <rdfs:comment xml:lang="fr">Hébergement offre Service</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#participe_a -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#participe_a">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Touriste"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Activite"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#propose -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#propose">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#proposee_dans"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Activite"/>
+        <rdfs:comment xml:lang="fr">Desination propose Acivité</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#proposee_dans -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#proposee_dans">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Activite"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Destination"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#reserve_transport -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#reserve_transport">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Touriste"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Transport"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#situe_a -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#situe_a">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Hebergement"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Destination"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#visite -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#visite">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Touriste"/>
+        <rdfs:comment xml:lang="fr">Touriste visite Destination</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#visitee_par -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#visitee_par">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Destination"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#age_touriste -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#age_touriste">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Touriste"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#capacite_heb -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#capacite_heb">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Hebergement"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#capacite_transport -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#capacite_transport">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Transport"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#duree_activite -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#duree_activite">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Activite"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#est_public -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#est_public">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Transport"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#nationalite -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#nationalite">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Touriste"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#nb_etoiles -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#nb_etoiles">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Hotel"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#nom_activite -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#nom_activite">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Activite"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#nom_destination -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#nom_destination">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#nom_heb -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#nom_heb">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Hebergement"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#nom_service -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#nom_service">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Service"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#nom_touriste -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#nom_touriste">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Touriste"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#nom_transport -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#nom_transport">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Transport"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#prix_heb -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#prix_heb">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Hebergement"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#prix_service -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#prix_service">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Service"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#prix_transport -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#prix_transport">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Transport"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#superficie -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#superficie">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Activite -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Activite">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#proposee_dans"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Destination"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#nom_activite"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:seeAlso rdf:resource="wd:Q2823750"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Activite_Culturelle -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Activite_Culturelle">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Activite"/>
+        <rdfs:seeAlso rdf:resource="wd:Q116699196"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Activite_Nature -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Activite_Nature">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Activite"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Activite_Sportive -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Activite_Sportive">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Activite"/>
+        <rdfs:seeAlso rdf:resource="wd:Q2093360"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Destination -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Destination">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#accessible_par"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Transport"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#visitee_par"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:minQualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Touriste"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#superficie"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:minQualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#nom_destination"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:seeAlso rdf:resource="wd:Q1200957"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Exposition -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Exposition">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Activite_Culturelle"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#festival"/>
+        <rdfs:seeAlso rdf:resource="wd:Q2642214"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Hebergement -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Hebergement">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#situe_a"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Destination"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#capacite_heb"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#prix_heb"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:minQualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#nom_heb"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:seeAlso rdf:resource="wd:Q5056668"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Hotel -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Hotel">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Hebergement"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#nb_etoiles"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#nb_etoiles"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">5</owl:maxQualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#camping"/>
+        <rdfs:seeAlso rdf:resource="wd:Q27686"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Service -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Service">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#fourni_par"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Hebergement"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#nom_service"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:seeAlso rdf:resource="wd:Q7406919"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Servive_location -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Servive_location">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Service"/>
+        <rdfs:seeAlso rdf:resource="wd:Q897701"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Touriste -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Touriste">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#reserve_transport"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Destination"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#visite"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Destination"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#age_touriste"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:minQualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:seeAlso rdf:resource="wd:Q3333075"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Transport -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Transport">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#donne_acces_a"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Destination"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#capacite_transport"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#nom_transport"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:seeAlso rdf:resource="wd:Q7590"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Transport_aerien -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Transport_aerien">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Transport"/>
+        <rdfs:seeAlso rdf:resource="wd:Q1290606"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Transport_routier -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Transport_routier">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Transport"/>
+        <rdfs:seeAlso rdf:resource="wd:Q516739"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#camping -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#camping">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Hebergement"/>
+        <rdfs:seeAlso rdf:resource="wd:Q455550"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#festival -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#festival">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Activite_Culturelle"/>
+        <rdfs:seeAlso rdf:resource="wd:Q132241"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#pays -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#pays">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Destination"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#ville"/>
+        <rdfs:seeAlso rdf:resource="wd:Q16994"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#service_guide -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#service_guide">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Service"/>
+        <rdfs:seeAlso rdf:resource="wd:Q118247343"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#service_restauration -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#service_restauration">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Service"/>
+        <rdfs:seeAlso rdf:resource="wd:Q131792173"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#ville -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#ville">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Destination"/>
+        <rdfs:seeAlso rdf:resource="wd:Q29884"/>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Touriste1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Touriste1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Touriste"/>
+        <ontologie_prject:loge_dans rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#hotel1"/>
+        <ontologie_prject:participe_a rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#activite_sportive1"/>
+        <ontologie_prject:reserve_transport rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#transport_aerien1"/>
+        <ontologie_prject:visite rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#pays1"/>
+        <ontologie_prject:age_touriste rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">30</ontologie_prject:age_touriste>
+        <ontologie_prject:nationalite>Algérienne</ontologie_prject:nationalite>
+        <ontologie_prject:nom_touriste>Ali</ontologie_prject:nom_touriste>
+        <rdfs:seeAlso rdf:resource="wd:Q11905003"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Touriste2 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Touriste2">
+        <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Touriste"/>
+        <ontologie_prject:loge_dans rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#camping1"/>
+        <ontologie_prject:participe_a rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#exposition1"/>
+        <ontologie_prject:reserve_transport rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#transport_routier1"/>
+        <ontologie_prject:visite rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#ville2"/>
+        <ontologie_prject:nationalite>Algérienne</ontologie_prject:nationalite>
+        <ontologie_prject:nom_touriste>Ferhaoui</ontologie_prject:nom_touriste>
+        <rdfs:seeAlso rdf:resource="wd:Q125391467"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#activite_nature1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#activite_nature1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Activite_Nature"/>
+        <ontologie_prject:duree_activite rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</ontologie_prject:duree_activite>
+        <ontologie_prject:nom_activite>Randonnée  Djurdjura</ontologie_prject:nom_activite>
+        <rdfs:seeAlso rdf:resource="wd:Q3033100"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#activite_sportive1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#activite_sportive1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Activite_Sportive"/>
+        <ontologie_prject:duree_activite rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</ontologie_prject:duree_activite>
+        <ontologie_prject:nom_activite>Ski à Tikjda</ontologie_prject:nom_activite>
+        <rdfs:seeAlso rdf:resource="wd:Q3528392"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#camping1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#camping1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#camping"/>
+        <ontologie_prject:offre_service rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#service_guide1"/>
+        <ontologie_prject:offre_service rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#service_restauration1"/>
+        <ontologie_prject:capacite_heb rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">80</ontologie_prject:capacite_heb>
+        <ontologie_prject:nom_heb>Camping Vert</ontologie_prject:nom_heb>
+        <ontologie_prject:prix_heb rdf:datatype="http://www.w3.org/2001/XMLSchema#float">3000.0</ontologie_prject:prix_heb>
+        <rdfs:seeAlso rdf:resource="wd:Q118531823"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#exposition1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#exposition1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Exposition"/>
+        <ontologie_prject:duree_activite rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</ontologie_prject:duree_activite>
+        <ontologie_prject:nom_activite>Exposition Art</ontologie_prject:nom_activite>
+        <rdfs:seeAlso rdf:resource="wd:Q667276"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#festival1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#festival1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#festival"/>
+        <ontologie_prject:duree_activite rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</ontologie_prject:duree_activite>
+        <ontologie_prject:nom_activite>Festival National du Théâtre Amazigh</ontologie_prject:nom_activite>
+        <rdfs:seeAlso rdf:resource="wd:Q132241"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#hotel1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#hotel1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Hotel"/>
+        <ontologie_prject:offre_service rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#service_location1"/>
+        <ontologie_prject:capacite_heb rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">300</ontologie_prject:capacite_heb>
+        <ontologie_prject:nb_etoiles rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</ontologie_prject:nb_etoiles>
+        <ontologie_prject:nom_heb>Hôtel Ritz</ontologie_prject:nom_heb>
+        <ontologie_prject:prix_heb rdf:datatype="http://www.w3.org/2001/XMLSchema#float">15000.0</ontologie_prject:prix_heb>
+        <rdfs:seeAlso rdf:resource="wd:Q656054"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#pays1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#pays1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#pays"/>
+        <ontologie_prject:contient rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#hotel1"/>
+        <ontologie_prject:propose rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#activite_nature1"/>
+        <ontologie_prject:propose rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#exposition1"/>
+        <ontologie_prject:nom_destination>Algérie</ontologie_prject:nom_destination>
+        <ontologie_prject:superficie rdf:datatype="http://www.w3.org/2001/XMLSchema#float">2381741.0</ontologie_prject:superficie>
+        <rdfs:seeAlso rdf:resource="wd:Q2464599"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#service_guide1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#service_guide1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#service_guide"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#service_location1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#service_location1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Servive_location"/>
+        <rdfs:seeAlso rdf:resource="wd:Q3552899"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#service_restauration1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#service_restauration1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#service_restauration"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#transport_aerien1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#transport_aerien1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Transport_aerien"/>
+        <ontologie_prject:donne_acces_a rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#pays1"/>
+        <ontologie_prject:capacite_transport rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">150</ontologie_prject:capacite_transport>
+        <ontologie_prject:est_public rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</ontologie_prject:est_public>
+        <ontologie_prject:nom_transport>avion Vol202</ontologie_prject:nom_transport>
+        <ontologie_prject:prix_transport rdf:datatype="http://www.w3.org/2001/XMLSchema#float">20000.0</ontologie_prject:prix_transport>
+        <rdfs:seeAlso rdf:resource="wd:Q331624"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#transport_routier1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#transport_routier1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Transport_routier"/>
+        <ontologie_prject:donne_acces_a rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#ville2"/>
+        <ontologie_prject:capacite_transport rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">50</ontologie_prject:capacite_transport>
+        <ontologie_prject:est_public rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</ontologie_prject:est_public>
+        <ontologie_prject:nom_transport>Bus Alger - Tizi</ontologie_prject:nom_transport>
+        <ontologie_prject:prix_transport rdf:datatype="http://www.w3.org/2001/XMLSchema#float">300.0</ontologie_prject:prix_transport>
+        <rdfs:seeAlso rdf:resource="wd:Q5638"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#ville1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#ville1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#ville"/>
+        <ontologie_prject:contient rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#camping1"/>
+        <ontologie_prject:propose rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#activite_sportive1"/>
+        <ontologie_prject:nom_destination>Alger</ontologie_prject:nom_destination>
+        <ontologie_prject:superficie rdf:datatype="http://www.w3.org/2001/XMLSchema#float">1190.0</ontologie_prject:superficie>
+        <rdfs:seeAlso rdf:resource="wd:Q486210"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#ville2 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#ville2">
+        <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#ville"/>
+        <ontologie_prject:propose rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#festival1"/>
+        <ontologie_prject:nom_destination>Tizi Ouzou</ontologie_prject:nom_destination>
+        <ontologie_prject:superficie rdf:datatype="http://www.w3.org/2001/XMLSchema#float">102.0</ontologie_prject:superficie>
+        <rdfs:seeAlso rdf:resource="wd:Q277201"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Activite_Culturelle"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Activite_Nature"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Activite_Sportive"/>
+        </owl:members>
+    </rdf:Description>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Rules
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject/d">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject/a">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject/t">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject/tr">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject/h">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject/s">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment>Si une destination propose une activité, alors l’activité est proposée dans cette destination</rdfs:comment>
+        <rdfs:label>Activite_Proposee</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Destination"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject/d"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                <swrl:classPredicate rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Activite"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject/a"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#propose"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject/d"/>
+                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject/a"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#proposee_dans"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject/a"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject/d"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment>Si un touriste visite une destination, alors la destination est visitée par ce touriste</rdfs:comment>
+        <rdfs:label>Touriste_Visite</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Touriste"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject/t"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                <swrl:classPredicate rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Destination"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject/d"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#visite"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject/t"/>
+                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject/d"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#visitee_par"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject/d"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject/t"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment>Si une destination est accessible par un transport, alors le transport donne accès à cette destination</rdfs:comment>
+        <rdfs:label>Transport_Accessible</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Destination"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject/d"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                <swrl:classPredicate rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Transport"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject/tr"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#accessible_par"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject/d"/>
+                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject/tr"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#donne_acces_a"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject/tr"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject/d"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment>Si un hébergement offre un service, alors le service est fourni par cet hébergement</rdfs:comment>
+        <rdfs:label>Service_Fourni</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Hebergement"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject/h"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                <swrl:classPredicate rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Service"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject/s"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#offre_service"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject/h"/>
+                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject/s"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#fourni_par"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject/s"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject/h"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment>Si un touriste est logé dans un hébergement, alors il est associé à cet hébergement</rdfs:comment>
+        <rdfs:label>Logement_Touriste</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Touriste"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject/t"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                <swrl:classPredicate rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#Hebergement"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject/h"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#loge_dans"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject/t"/>
+                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject/h"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject#heberge"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject/h"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/hp/ontologies/2025/11/ontologie_prject/t"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
